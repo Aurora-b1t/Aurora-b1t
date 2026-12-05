@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 268" width="900" height="268" role="img" aria-label="唐鸿宇 (Hongyu Tang) — Aurora-b1t Personal Homepage Banner">
+  <defs>
+    <radialGradient id="wash-light" cx="78%" cy="18%" r="58%">
+      <stop offset="0%" stop-color="#1e4e45" stop-opacity="0.065"/>
+      <stop offset="100%" stop-color="#1e4e45" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <!-- Gallery Plate Background & Hairline Border -->
+  <rect x="0.5" y="0.5" width="899" height="267" rx="3" fill="#f6f4ef" stroke="rgba(20,20,19,0.13)" stroke-width="1"/>
+  <rect x="1" y="1" width="898" height="266" rx="2.5" fill="url(#wash-light)"/>
+
+  <!-- Architectural Corner Registration Ticks -->
+  <g stroke="#1e4e45" stroke-width="1.15" fill="none">
+    <path d="M 14 26 V 14 H 26"/>
+    <path d="M 874 14 H 886 V 26"/>
+    <path d="M 14 242 V 254 H 26"/>
+    <path d="M 874 254 H 886 V 242"/>
+  </g>
+
+  <!-- Left Masthead Typography -->
+  <text x="52" y="50" fill="#1e4e45" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" letter-spacing="2.2">BEIJING · RESEARCH &amp; SYSTEMS</text>
+
+  <text x="52" y="104" fill="#141413" font-family="Georgia, 'Noto Serif SC', 'Songti SC', 'SimSun', serif" font-size="44" font-weight="600">唐鸿宇</text>
+
+  <text x="52" y="138" fill="#52504a" font-family="Georgia, 'Times New Roman', serif" font-size="25" font-style="italic">Hongyu Tang<tspan dx="12" font-style="normal" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" fill="#838077" letter-spacing="0.8">/ Aurora-b1t</tspan></text>
+
+  <text x="52" y="166" fill="#52504a" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" letter-spacing="1.4">DEEP RL · LLM POST-TRAINING · AI AGENT SYSTEMS</text>
+
+  <line x1="52" y1="184" x2="508" y2="184" stroke="rgba(20,20,19,0.12)" stroke-width="1"/>
+
+  <!-- Inverted Monochrome Homepage CTA -->
+  <rect x="52" y="200" width="286" height="34" rx="2" fill="#141413"/>
+  <text x="195" y="221" text-anchor="middle" fill="#f6f4ef" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" font-weight="600" letter-spacing="0.9">HOMEPAGE · aurora-b1t.github.io ↗</text>
+
+  <text x="356" y="221" fill="#838077" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" letter-spacing="0.6">ORCID 0009-0003-1301-0187</text>
+
+  <!-- Right Sculptural Isometric Prism & Orbit -->
+  <g>
+    <line x1="576" y1="130.0" x2="862" y2="130.0" stroke="rgba(20,20,19,0.09)" stroke-width="1"/>
+    <ellipse cx="724.0" cy="130.0" rx="70" ry="29" transform="rotate(-12.6 724.0 130.0)" fill="none" stroke="rgba(20,20,19,0.09)" stroke-width="1"/>
+    <ellipse cx="724.0" cy="130.0" rx="106" ry="44" transform="rotate(10.3 724.0 130.0)" fill="none" stroke="rgba(20,20,19,0.09)" stroke-width="1"/>
+    <line x1="723.7" y1="127.2" x2="747.6" y2="97.2" stroke="rgba(20,20,19,0.18)" stroke-width="0.8"/>
+    <line x1="794.0" y1="88.8" x2="753.1" y2="118.0" stroke="rgba(20,20,19,0.18)" stroke-width="0.8"/>
+    <line x1="801.4" y1="176.0" x2="750.5" y2="164.8" stroke="rgba(20,20,19,0.18)" stroke-width="0.8"/>
+    <line x1="723.6" y1="209.2" x2="745.8" y2="138.9" stroke="rgba(20,20,19,0.18)" stroke-width="0.8"/>
+    <line x1="653.9" y1="88.3" x2="699.4" y2="97.6" stroke="rgba(20,20,19,0.18)" stroke-width="0.8"/>
+    <line x1="724.4" y1="41.0" x2="696.0" y2="118.5" stroke="rgba(20,20,19,0.18)" stroke-width="0.8"/>
+    <line x1="724.5" y1="133.8" x2="698.5" y2="165.5" stroke="rgba(20,20,19,0.18)" stroke-width="0.8"/>
+    <line x1="646.5" y1="175.6" x2="701.3" y2="139.4" stroke="rgba(20,20,19,0.18)" stroke-width="0.8"/>
+    <line x1="747.6" y1="97.2" x2="753.1" y2="118.0" stroke="#1e4e45" stroke-width="1.3"/>
+    <line x1="753.1" y1="118.0" x2="750.5" y2="164.8" stroke="#1e4e45" stroke-width="1.3"/>
+    <line x1="750.5" y1="164.8" x2="745.8" y2="138.9" stroke="rgba(30,78,69,0.22)" stroke-width="0.9"/>
+    <line x1="745.8" y1="138.9" x2="747.6" y2="97.2" stroke="rgba(30,78,69,0.22)" stroke-width="0.9"/>
+    <line x1="699.4" y1="97.6" x2="696.0" y2="118.5" stroke="#1e4e45" stroke-width="1.3"/>
+    <line x1="696.0" y1="118.5" x2="698.5" y2="165.5" stroke="#1e4e45" stroke-width="1.3"/>
+    <line x1="698.5" y1="165.5" x2="701.3" y2="139.4" stroke="rgba(30,78,69,0.22)" stroke-width="0.9"/>
+    <line x1="701.3" y1="139.4" x2="699.4" y2="97.6" stroke="rgba(30,78,69,0.22)" stroke-width="0.9"/>
+    <line x1="747.6" y1="97.2" x2="699.4" y2="97.6" stroke="rgba(30,78,69,0.22)" stroke-width="0.9"/>
+    <line x1="753.1" y1="118.0" x2="696.0" y2="118.5" stroke="#1e4e45" stroke-width="1.3"/>
+    <line x1="750.5" y1="164.8" x2="698.5" y2="165.5" stroke="#1e4e45" stroke-width="1.3"/>
+    <line x1="745.8" y1="138.9" x2="701.3" y2="139.4" stroke="rgba(30,78,69,0.22)" stroke-width="0.9"/>
+    <line x1="723.7" y1="127.2" x2="794.0" y2="88.8" stroke="rgba(20,20,19,0.18)" stroke-width="0.95"/>
+    <line x1="794.0" y1="88.8" x2="801.4" y2="176.0" stroke="#141413" stroke-width="1.45"/>
+    <line x1="801.4" y1="176.0" x2="723.6" y2="209.2" stroke="#141413" stroke-width="1.45"/>
+    <line x1="723.6" y1="209.2" x2="723.7" y2="127.2" stroke="rgba(20,20,19,0.18)" stroke-width="0.95"/>
+    <line x1="653.9" y1="88.3" x2="724.4" y2="41.0" stroke="#141413" stroke-width="1.45"/>
+    <line x1="724.4" y1="41.0" x2="724.5" y2="133.8" stroke="#141413" stroke-width="1.45"/>
+    <line x1="724.5" y1="133.8" x2="646.5" y2="175.6" stroke="#141413" stroke-width="1.45"/>
+    <line x1="646.5" y1="175.6" x2="653.9" y2="88.3" stroke="#141413" stroke-width="1.45"/>
+    <line x1="723.7" y1="127.2" x2="653.9" y2="88.3" stroke="rgba(20,20,19,0.18)" stroke-width="0.95"/>
+    <line x1="794.0" y1="88.8" x2="724.4" y2="41.0" stroke="#141413" stroke-width="1.45"/>
+    <line x1="801.4" y1="176.0" x2="724.5" y2="133.8" stroke="#141413" stroke-width="1.45"/>
+    <line x1="723.6" y1="209.2" x2="646.5" y2="175.6" stroke="#141413" stroke-width="1.45"/>
+    <circle cx="786.9" cy="175.0" r="3.2" fill="#1e4e45"/>
+  </g>
+
+  <text x="848" y="244" text-anchor="end" fill="#838077" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.5" letter-spacing="1.4">FIG 00 · ISOMETRIC PRISM</text>
+</svg>
